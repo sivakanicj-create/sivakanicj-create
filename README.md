@@ -29,9 +29,6 @@ I'm currently developing strong foundations in **Python** and **Data Science**. 
 **Programming Language**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**Machine Learning**  
-![ML Algorithms](https://img.shields.io/badge/ML_Algorithms-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
 **Data Science**  
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
