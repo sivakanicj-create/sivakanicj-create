@@ -11,7 +11,7 @@
 <h2 align="center">👋 Hi there, I'm Sivakani</h2>
 
 <p align="center">
-  🎓 B.Tech AI & DS Student | 🧠 AI & ML Developer | 🌐 Erode, India
+  🎓 B.Tech AI & DS Student | 🧠 AI & ML Enthusiast | 🌐 Erode, India
 </p>
 
 ---
