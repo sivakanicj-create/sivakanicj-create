@@ -57,23 +57,6 @@ I'm currently developing strong foundations in **Python** and **Data Science**. 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sivakanicj-create&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivakanicj-create&layout=compact&theme=tokyonight&hide_border=true" alt="Most Languages Used" height="165" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sivakanicj-create&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 ## 👁 Profile Views
 
 <p align="center">
